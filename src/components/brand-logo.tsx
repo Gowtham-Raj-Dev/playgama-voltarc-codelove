@@ -4,7 +4,7 @@ interface BrandLogoProps {
   compact?: boolean;
 }
 
-/** Original VOLTARC emblem adaptive across Pure Black & Crisp White themes with Red Neon accent. */
+/** Original VOLTARC Volt+Arc emblem adaptive across Pure Black & Crisp White themes with Red Neon accent. */
 export function BrandLogo({ compact = false }: BrandLogoProps) {
   return (
     <Link
@@ -12,25 +12,36 @@ export function BrandLogo({ compact = false }: BrandLogoProps) {
       className="group inline-flex items-center gap-2.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF1E42]/80"
       aria-label="VOLTARC Home"
     >
-      <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0D0D0F] ring-1 ring-white/15 transition-transform duration-300 group-hover:scale-105 group-hover:ring-[#FF1E42]/60">
+      <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0B0B0F] ring-1 ring-[#FF1E42]/35 transition-transform duration-300 group-hover:scale-105 group-hover:ring-[#FF1E42]/70">
         <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
+          width="24"
+          height="24"
+          viewBox="0 0 64 64"
           fill="none"
           aria-hidden="true"
-          className="transition-transform duration-300 group-hover:rotate-[-4deg]"
+          className="transition-transform duration-300 group-hover:scale-105"
         >
           <path
-            d="M4.5 5.5L10.8 19.5L13.6 13.4L19.5 5.5H15.2L11.7 10.7L9.1 5.5H4.5Z"
+            d="M13 39C18.5 48.5 24.8 52 32 52C39.2 52 45.5 48.5 51 39"
+            stroke="url(#voltarc-arc-grad)"
+            strokeWidth="3.5"
+            strokeLinecap="round"
+          />
+          <path
+            d="M14.5 14H24.2L32 34.5L39.8 14H49.5L35.6 46.5H28.4L14.5 14Z"
             fill="url(#voltarc-red-grad)"
           />
-          <circle cx="17.8" cy="17.5" r="2.2" fill="#FFFFFF" />
+          <path d="M33.5 13L28 24H32.5L30 33L37 21H32.2L33.5 13Z" fill="#FFFFFF" />
           <defs>
-            <linearGradient id="voltarc-red-grad" x1="4.5" y1="5.5" x2="19.5" y2="19.5" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#FF4D6D" />
-              <stop offset="55%" stopColor="#FF1E42" />
+            <linearGradient id="voltarc-red-grad" x1="14" y1="12" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#FF5C77" />
+              <stop offset="50%" stopColor="#FF1E42" />
               <stop offset="100%" stopColor="#B91C1C" />
+            </linearGradient>
+            <linearGradient id="voltarc-arc-grad" x1="14" y1="42" x2="50" y2="42" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.15" />
+              <stop offset="50%" stopColor="#FFFFFF" stopOpacity="0.95" />
+              <stop offset="100%" stopColor="#FF99AC" stopOpacity="0.2" />
             </linearGradient>
           </defs>
         </svg>
