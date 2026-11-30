@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/",
     "/privacy/",
     "/terms/",
+    "/community/",
     "/contact/",
   ];
 

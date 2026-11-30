@@ -31,6 +31,7 @@ const NAV_LINKS = [
   { href: "/new-games/", label: "New Games", icon: Sparkles },
   { href: "/trending/", label: "Trending", icon: Flame },
   { href: "/collections/", label: "Collections", icon: Layers },
+  { href: "/community/", label: "Community", icon: Sparkles },
 ] as const;
 
 function normalizeRoute(path: string) {

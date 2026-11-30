@@ -8,6 +8,7 @@ import { DEFAULT_OG_IMAGE, ROBOTS } from "@/lib/seo";
 import { absoluteUrl, CODELOVE_NETWORK, SITE } from "@/lib/site";
 import { THEME_SCRIPT } from "@/lib/theme";
 import "./globals.css";
+import RouteScrollReset from "@/components/RouteScrollReset";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -141,6 +142,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
         />
         <MotionProvider>
+          <RouteScrollReset />
           <SiteHeader />
           <main className="flex-1">{children}</main>
           <SiteFooter />

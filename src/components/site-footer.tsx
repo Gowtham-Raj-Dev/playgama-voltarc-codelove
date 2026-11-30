@@ -136,6 +136,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/community/" className="hover:text-[#FF1E42] transition-colors">
+                  Community
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-[#FF1E42] transition-colors">
                   Contact
                 </Link>
