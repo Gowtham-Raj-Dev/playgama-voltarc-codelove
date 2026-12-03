@@ -132,6 +132,17 @@ export default function RootLayout({
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1282068947061740"
           crossOrigin="anonymous"
         />
+        {/* Google Analytics 4 (CodeLove network property) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-65L0LB1CJT"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-65L0LB1CJT');",
+          }}
+        />
         {/* CodeLove Analytics (admin.codelove.in) */}
         <script async src="https://admin.codelove.in/t.js" />
       </head>
